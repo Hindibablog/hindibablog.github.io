@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hindiba | Edebiyat ve Düşünce</title>
+<meta name="description" content="Hindiba: Edebiyat, kitaplar, insan ve hayat üzerine yazılar.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f5f1e9;
+  color: #292820;
+  font-family: Georgia, serif;
+}
+header {
+  padding: 24px 8%;
+  border-bottom: 1px solid #d9d0c2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  letter-spacing: 2px;
+}
+nav a {
+  color: #514b40;
+  text-decoration: none;
+  margin-left: 22px;
+  font-family: Inter, sans-serif;
+  font-size: 12px;
+}
+.hero {
+  padding: 105px 10% 95px;
+  text-align: center;
+}
+.eyebrow {
+  font-family: Inter, sans-serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #89775e;
+  text-transform: uppercase;
+}
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 7vw, 76px);
+  font-weight: 400;
+  margin: 25px 0;
+}
+.hero p {
+  max-width: 570px;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.9;
+  color: #6b655a;
+}
+.line {
+  width: 55px;
+  height: 1px;
+  background: #9b8565;
+  margin: 35px auto;
+}
+section {
+  padding: 65px 10%;
+}
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  font-weight: 400;
+  margin-bottom: 35px;
+}
+.articles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+  gap: 25px;
+}
+.article {
+  border-top: 1px solid #cfc4b4;
+  padding: 25px 5px;
+}
+.article small {
+  font-family: Inter, sans-serif;
+  color: #967d5e;
+  letter-spacing: 2px;
+  font-size: 10px;
+}
+.article h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 400;
+}
+.article p {
+  color: #716b60;
+  line-height: 1.8;
+  font-size: 15px;
+}
+.about {
+  background: #eae3d7;
+  text-align: center;
+}
+.about p {
+  max-width: 620px;
+  margin: auto;
+  line-height: 2;
+  font-size: 17px;
+  color: #625b50;
+}
+footer {
+  padding: 35px;
+  text-align: center;
+  color: #887f71;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+@media(max-width:600px) {
+  header { padding: 20px; }
+  nav a { margin-left: 10px; font-size: 10px; }
+  .logo { font-size: 27px; }
+  .hero { padding: 75px 8%; }
+  section { padding: 50px 8%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">hindiba.</div>
+  <nav>
+    <a href="#yazilar">YAZILAR</a>
+    <a href="#hakkinda">HİNDİBA</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="eyebrow">Edebiyat · İnsan · Hayat</div>
+  <h1>Bazen bir kelime<br>yeter.</h1>
+  <div class="line"></div>
+  <p>
+    Kitapların arasında kaybolan düşünceler,
+    insanın kendine sakladığı sorular ve
+    hayatın görünmeyen tarafı üzerine...
+  </p>
+</div>
+
+<section id="yazilar">
+  <div class="section-title">Sayfalardan notlar</div>
+  <div class="articles">
+
+    <article class="article">
+      <small>EDEBİYAT</small>
+      <h3>Bir kitabı sevmek ne demektir?</h3>
+      <p>Bazen bir kitabı değil, onun içinde kendimizden bulduğumuz bir parçayı severiz.</p>
+    </article>
+
+    <article class="article">
+      <small>İNSAN</small>
+      <h3>İnsan kendine ne kadar yabancıdır?</h3>
+      <p>Başkalarına anlattığımız insanla içimizde taşıdığımız insan aynı mıdır?</p>
+    </article>
+
+    <article class="article">
+      <small>DÜŞÜNCE</small>
+      <h3>Okumak ve anlamak arasındaki mesafe</h3>
+      <p>Her okuduğumuz şey bizi değiştirir mi, yoksa bazı cümleler yalnızca yanımızdan mı geçer?</p>
+    </article>
+
+  </div>
+</section>
+
+<section class="about" id="hakkinda">
+  <div class="section-title">Hindiba nedir?</div>
+  <p>
+    Hindiba, edebiyatın ve düşüncenin kesiştiği küçük bir durak.
+    Burada kitaplardan, insanlardan, çelişkilerden ve
+    hayatın üzerinde fazla durulmayan ayrıntılarından söz edilir.
+    Her şey biraz merakla başlar.
+  </p>
+</section>
+
+<footer>
+  HİNDİBA · KELİMELERİN ARASINDA BİR YER
+</footer>
+
+</body>
+</html>
