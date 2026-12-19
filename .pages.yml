@@ -1,0 +1,39 @@
+media:
+  input: uploads
+  output: /uploads
+
+content:
+  - name: posts
+    label: Yazılar
+    type: collection
+    path: yazilar
+    fields:
+      - name: title
+        label: Yazı başlığı
+        type: string
+
+      - name: date
+        label: Yayın tarihi
+        type: date
+
+      - name: category
+        label: Kategori
+        type: select
+        options:
+          values:
+            - Kitapların Ardından
+            - İnsan Meselesi
+            - Zihnin Kıyısında
+            - Yazarın Defteri
+
+      - name: excerpt
+        label: Kısa açıklama
+        type: text
+
+      - name: cover
+        label: Kapak görseli
+        type: image
+
+      - name: body
+        label: Yazı
+        type: rich-text
